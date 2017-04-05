@@ -1,7 +1,8 @@
 Karin Meier's [Squid's Blog](http://gigasquidsoftware.com), on Clojure, machine learning, art, life, etc.
 
-http://clojureforscience.novonon.com
+[Clojure: For Science!](http://clojureforscience.novonon.com): Blog on Clojure and science.
 
-https://arstechnica.com/science/2014/05/scientific-computings-future-can-any-coding-language-top-a-1950s-behemoth/
+[Scientific computing’s future: Can any coding language top a 1950s behemoth?](https://arstechnica.com/science/2014/05/scientific-computings-future-can-any-coding-language-top-a-1950s-behemoth):
+Article in *Ars Technica* which discusses Clojure, Julia, and Fortran.
 
-http://blog.podsnap.com/arsticle.html
+[Fortran, Clojure, Haskell and Julia are not at war](http://blog.podsnap.com/arsticle.html): Response to the *Ars Technica* article by Peter Fraenkel, from his blog *podsnap*.
