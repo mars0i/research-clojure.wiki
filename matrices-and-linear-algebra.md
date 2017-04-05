@@ -1,3 +1,3 @@
-[core.matrix](https://github.com/mikera/core.matrix): Matrix framework for Clojure.  Provides a common interface to several underlying implementations with different costs and benefits.  core.matrix often makes switching between implementations trivial. 
+[core.matrix](https://github.com/mikera/core.matrix), by Mike Anderson and many other contributors: Matrix framework for Clojure.  Provides a common interface to several underlying implementations with different costs and benefits.  core.matrix often makes switching between implementations trivial. 
 
-[Neanderthal](http://neanderthal.uncomplicate.org): A fast matrix implementation for Clojure.  (Not integrated into core.matrix--not yet, anyway.)
+[Neanderthal](http://neanderthal.uncomplicate.org) by Dragan Djuric: A fast matrix implementation for Clojure.  (Not integrated into core.matrix--not yet, anyway.)
