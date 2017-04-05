@@ -4,7 +4,7 @@ Rich Hickey's [ants simulation](https://github.com/juliangamble/clojure-ants-sim
 
 Marshall Abrams' [popco2](https://github.com/mars0i/popco2): Cultural transmission with analogy-influenced biases, using Holyoak and Thagard's (1989) ACME model of analogy recognition. popco2 is a framework for agent-based simulations in which agents' communication of their simulated beliefs depends how those beliefs do, or do not, fit into analogies.
 
-Marshall Abrams' [pasta](https://github.com/mars0i/pasta): Agent-based simulation using [MASON](http://cs.gmu.edu/~eclab/projects/mason), with natural selection on (a) agents who implement a very simple model of individual learning by prediction error minimization, (b) agents that don't learn, but produce different types of offspring that are well suited or poorly suited for survival in different environments, (c) agents that engage in a simple form of social learning by copying from nearby agents.
+Marshall Abrams' [pasta](https://github.com/mars0i/pasta): Agent-based simulation using [MASON](http://cs.gmu.edu/~eclab/projects/mason), with natural selection on (a) agents who implement a very simple model of individual learning by prediction error minimization, (b) agents who don't learn, but produce different types of offspring that are well suited or poorly suited for survival in different environments, (c) agents who engage in a simple form of social learning by copying from nearby agents.
 
 Marshall Abrams' [intermittran](https://github.com/mars0i/intermittran): Experiments with intermittent between-group communication.  Uses [MASON](http://cs.gmu.edu/~eclab/projects/mason).
 
