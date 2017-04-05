@@ -1,6 +1,8 @@
 (Some things are just art, and some things are just data visualization, but there are also some things that are both.)
 
-Kerning Labs' [C2](https://keminglabs.com/c2) Clojurescript data visualization library.
+Kerning Labs' [C2](https://keminglabs.com/c2) Clojurescript D3-like data visualization library.
+
+ClojureWerkz's [Envision](https://github.com/clojurewerkz/envision) data visualization library.  Based partly on [D3](https://d3js.org/).
 
 [Quil](http://quil.info): Clojure/ClojureScript library for creating interactive drawings and animations.  Quil is a Clojure wrapper around [Processing](https://processing.org).
 
