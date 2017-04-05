@@ -1,6 +1,6 @@
 Karin Meier's [Squid's Blog](http://gigasquidsoftware.com), on Clojure, machine learning, art, life, etc.
 
-[Clojure: For Science!](http://clojureforscience.novonon.com): Blog on Clojure and science by Egg Syntax (Davis) and George Kierstein.
+[Clojure: For Science!](http://clojureforscience.novonon.com): Blog on Clojure and science by Egg Syntax and George Kierstein.
 
 [Scientific computing’s future: Can any coding language top a 1950s behemoth?](https://arstechnica.com/science/2014/05/scientific-computings-future-can-any-coding-language-top-a-1950s-behemoth):
 Article in *Ars Technica* discussing Clojure, Julia, and Fortran.
