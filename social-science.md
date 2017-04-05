@@ -1,0 +1,1 @@
+Marshall Abrams' [infercult](https://github.com/mars0i/infercult): Aggregate cultural transmission models involving inference.
