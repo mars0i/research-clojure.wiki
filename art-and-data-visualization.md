@@ -1,6 +1,6 @@
 Some things are just art, and some things are just data visualization, but some things are both.  This page includes both.
 
-Kerning Labs' [C2](https://keminglabs.com/c2) Clojurescript D3-like data visualization library.
+Kerning Labs' [C2](https://keminglabs.com/c2): Clojurescript D3-like data visualization library.
 
 ClojureWerkz's [Envision](https://github.com/clojurewerkz/envision) data visualization library.  Based partly on [D3](https://d3js.org/).
 
