@@ -1,0 +1,1 @@
+Karin Meier's [Squid's Blog](http://gigasquidsoftware.com), on Clojure, machine learning, art, life, etc.
