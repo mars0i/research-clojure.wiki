@@ -2,6 +2,8 @@ Joseph Wilk's blog post on [Creative Machines](http://blog.josephwilk.net/clojur
 
 [Overtone](http://overtone.github.io): Collaborative Programmable Music.
 
+[Overtone tutorial](http://onloop.net/tenor) by Pranav Ravichandran.
+
 Chris Ford's [klangmeister](https://github.com/ctford/klangmeister), a musical scratchpad.
 
 Chris Ford's [leipzig](https://github.com/ctford/leipzig), a composition library for Clojure and Clojurescript.
