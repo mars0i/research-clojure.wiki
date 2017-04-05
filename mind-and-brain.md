@@ -1,3 +1,3 @@
 There might be something relevant on the machine learning page as well.
 
-Marshall Abrams' [free](https://github.com/mars0i/free), Experiments with free energy minimization, i.e. prediction error minimization, i.e. predictive processing--in the neuroscience sense.
+Marshall Abrams' [free](https://github.com/mars0i/free): Experiments with free energy minimization, i.e. prediction error minimization, i.e. predictive processing--in the neuroscience sense.
