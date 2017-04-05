@@ -1,4 +1,4 @@
-(Some things are just art, and some things are just data visualization, but there are also some things that are both.)
+Some things are just art, and some things are just data visualization, but some things that are both.
 
 Kerning Labs' [C2](https://keminglabs.com/c2) Clojurescript D3-like data visualization library.
 
