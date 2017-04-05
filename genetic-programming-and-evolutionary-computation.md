@@ -1,0 +1,1 @@
+[Lee Spector's projects page](http://faculty.hampshire.edu/lspector/code.html), containing links to multiple Clojure-based genetic programming and evolutionary computation projects.
