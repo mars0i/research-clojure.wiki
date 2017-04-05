@@ -1,6 +1,6 @@
 Lee Spector's [pucks](https://blog4pucks.blogspot.com): An environment for experiments and education in artificial intelligence and artificial life.
 
-Rich Hickey's [ants simulation](https://github.com/juliangamble/clojure-ants-simulation) at Julian Gamble's github page.  (I'm not sure what the original source of this is.  It's not currently listed on Rich's github page.)
+Rich Hickey's [ants simulation](https://github.com/juliangamble/clojure-ants-simulation) at Julian Gamble's github page.  (I'm not sure what the original source of this is.  It's not currently listed on RH's github page.)
 
 Marshall Abrams' [popco2](https://github.com/mars0i/popco2): Cultural transmission with analogy-influenced biases, using Holyoak and Thagard's (1989) ACME model of analogy recognition. popco2 is a framework for agent-based simulations in which agents' communication of their simulated beliefs depends how those beliefs do, or do not, fit into analogies.
 
