@@ -8,4 +8,4 @@ Chris Ford's [leipzig](https://github.com/ctford/leipzig), a composition library
 
 [Meta-eX](http://meta-ex.com), a live-coding music duo consisting of Sam Aaron and Jonathan Graham.  They are no longer performing as a duo.
 
-[Meta-eX: the music of code](https://www.imperica.com/en/in-conversation-with/meta-ex-the-music-of-code): Interview with Meta-eX in *impirica*.
+[Meta-eX: the music of code](https://www.imperica.com/en/in-conversation-with/meta-ex-the-music-of-code): Interview with Meta-eX in *impirica* magazine.
