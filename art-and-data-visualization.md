@@ -10,4 +10,4 @@ Tyler Hobb's [Using Quil for Artwork](http://www.tylerlhobbs.com/writings/using-
 
 Daniel Kirsch's [Unfolding Quil](https://medium.com/@danielkirsch/unfolding-quil-bf9a171b5405): Set up Quil with the Unfolding library for geovisualizations.
 
-http://blog.fikesfarm.com/posts/2015-05-24-bocko-low-res-clojure-graphics.html
+Mike Fike's Block provides an extra dimension for those learning Clojure: The ability to plot colorful graphics.  [blog post](http://blog.fikesfarm.com/posts/2015-05-24-bocko-low-res-clojure-graphics.html), [git repo](https://github.com/mfikes/bocko).
