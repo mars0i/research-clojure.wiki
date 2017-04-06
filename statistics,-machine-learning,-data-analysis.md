@@ -4,4 +4,6 @@ Gilboz's [Clojure Machine Learning, Math & Statistical Libraries Collection](htt
 
 [Clojure numerics](https://github.com/clojure-numerics) collection of git repos.
 
+[Clojuratica](http://clojuratica.weebly.com) interface to Mathematica
+
 There might be something relevant on the mind and brain page here as well.
