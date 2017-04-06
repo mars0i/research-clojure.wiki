@@ -8,7 +8,7 @@ Marshall Abrams' [pasta](https://github.com/mars0i/pasta): Agent-based simulatio
 
 Marshall Abrams' [intermittran](https://github.com/mars0i/intermittran): Experiments with intermittent between-group communication.  Uses [MASON](http://cs.gmu.edu/~eclab/projects/mason).
 
-Marshall Abrams' [clj-agentscript1](https://github.com/mars0i/clj-agentscript1): A simple illustration of the use AgentScript in Clojurescript.  ([AgentScript](http://agentscript.org/) is an agent-based modeling framework written primarily in Coffeescript.)
+Marshall Abrams' [clj-agentscript1](https://github.com/mars0i/clj-agentscript1): A simple illustration of the use AgentScript in Clojurescript.  ([AgentScript](http://agentscript.org/) is an agent-based modeling framework written primarily in Coffeescript.  It's easy to use from Javascript, too.)
 
 Marshall Abrams' [majure](https://github.com/mars0i/majure): Explores different ways of using Clojure to rewritte the Student application from chapter 2 of the [MASON](http://cs.gmu.edu/~eclab/projects/mason) manual v. 18.
 
