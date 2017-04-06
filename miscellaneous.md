@@ -1,3 +1,7 @@
+Gilboz's [Clojure Machine Learning, Math & Statistical Libraries Collection](http://www.gilboz.com/b/clojure-machine-learning-math-statistical-libraries-collection-cm567)
+
+[Clojure numerics](https://github.com/clojure-numerics) collection of git repos.
+
 Karin Meier's [Squid's Blog](http://gigasquidsoftware.com), on Clojure, machine learning, art, life, etc.
 
 [Jennifer Eliuk's blog](http://jennifereliuk.com/) on (+ Clojure Ruby Biology Art).
