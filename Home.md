@@ -1,4 +1,4 @@
-**tl;dr**: This wiki collects links and info on scientific, creative, and academic uses of [Clojure](https://clojure.org), including science, digital humanities, art, music, etc.  Having a central location for such information will help those of us interested in such work, and might help promote the use of Clojure in applications that are not purely business oriented.  In the end, this will help the business end of the Clojure community, too.
+**tl;dr**: This wiki collects links and info on scientific, creative, and academic uses of [Clojure](https://clojure.org), including science, digital humanities, art, music, etc.  Having a central location for such information will help those of us interested in such work, and might help promote the use of Clojure in applications that are not purely business-oriented.  (In the end, this will help the business end of the Clojure community, too.)
 
 Contributions welcome!
 
